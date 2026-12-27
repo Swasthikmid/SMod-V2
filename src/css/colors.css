@@ -28,8 +28,9 @@ $ui-secondary-light: hsla(215, 75%, 95%, 1);
 $ui-tertiary-light: hsla(215, 50%, 90%, 1);
 $text-primary-light: hsla(225, 15%, 40%, 1);
 
-$red-primary: hsla(194, 100%, 50%, 1);
-$red-tertiary: hsla(203, 100%, 39%, 1);
+/* Recoloured from blue to SMod green */
+$red-primary: #48ff00;
+$red-tertiary: #32cc00;
 
 $sound-primary: hsla(300, 53%, 60%, 1);
 $sound-tertiary: hsla(300, 48%, 50%, 1);
