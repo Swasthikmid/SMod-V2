@@ -16,21 +16,26 @@ $text-primary: var(--text-primary, hsla(225, 15%, 40%, 1));
 $text-primary-transparent: hsla(225, 15%, 40%, 0.75);
 
 /* SMod green accent */
-$motion-primary: #48ff00;
-$motion-tertiary: #32cc00;
-$motion-transparent: rgba(72, 255, 0, 0.35);
-$motion-light-transparent: rgba(50, 204, 0, 0.15);
+$motion-primary: var(--motion-primary, #48ff00);
+$motion-tertiary: var(--motion-tertiary, #32cc00);
+$motion-transparent: var(--motion-transparent, rgba(72, 255, 0, 0.35));
+$motion-light-transparent: var(--motion-light-transparent, rgba(50, 204, 0, 0.15));
 
 /* opt-in theme overrides */
-$motion-primary-dark: #32cc00;
+$motion-primary-dark: var(--motion-primary-dark, #32cc00);
 $ui-primary-light: hsla(215, 100%, 95%, 1);
 $ui-secondary-light: hsla(215, 75%, 95%, 1);
 $ui-tertiary-light: hsla(215, 50%, 90%, 1);
 $text-primary-light: hsla(225, 15%, 40%, 1);
 
+/* DinosaurMod menu bar additions */
+$menu-bar-background: var(--menu-bar-background, $motion-primary);
+$menu-bar-background-dark: var(--menu-bar-background-dark, $motion-primary-dark);
+$menu-bar-background-image: var(--menu-bar-background-image, none);
+
 /* Recoloured from blue to SMod green */
-$red-primary: #48ff00;
-$red-tertiary: #32cc00;
+$red-primary: var(--red-primary, #48ff00);
+$red-tertiary: var(--red-tertiary, #32cc00);
 
 $sound-primary: hsla(300, 53%, 60%, 1);
 $sound-tertiary: hsla(300, 48%, 50%, 1);
@@ -47,9 +52,9 @@ $error-light: hsla(30, 100%, 70%, 1);
 $error-transparent: hsla(30, 100%, 55%, 0.25);
 
 /* SMod extension accents */
-$extensions-primary: #48ff00;
-$extensions-tertiary: #32cc00;
-$extensions-transparent: rgba(72, 255, 0, 0.35);
-$extensions-light: #32cc00;
+$extensions-primary: var(--extensions-primary, #48ff00);
+$extensions-tertiary: var(--extensions-tertiary, #32cc00);
+$extensions-transparent: var(--extensions-transparent, rgba(72, 255, 0, 0.35));
+$extensions-light: var(--extensions-light, #32cc00);
 
-$drop-highlight: #80ff4d;
+$drop-highlight: var(--drop-highlight, #80ff4d);
